@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #141413;
+  --color-surface: #1E1D1A;
+  --color-card: #252420;
+  --color-line: #34322C;
+  --color-ink: #F5F0E6;
+  --color-muted: #A6A095;
+  --color-accent: #C89B5C;
+  --color-accent-hover: #D6AB6E;
+  --color-accent-ink: #141413;
+}
+
+@layer base {
+  html {
+    font-family: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes salon-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-salon-marquee {
+  display: flex;
+  width: max-content;
+  animation: salon-marquee 28s linear infinite;
+}
+
+.animate-salon-marquee:hover {
+  animation-play-state: paused;
+}
